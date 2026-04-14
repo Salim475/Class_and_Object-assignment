@@ -1,0 +1,15 @@
+C:\Users\SALIM\Desktop\class%object-assignment\bin\Debug\net10.0\class%object-assignment.exe
+C:\Users\SALIM\Desktop\class%object-assignment\bin\Debug\net10.0\class%object-assignment.deps.json
+C:\Users\SALIM\Desktop\class%object-assignment\bin\Debug\net10.0\class%object-assignment.runtimeconfig.json
+C:\Users\SALIM\Desktop\class%object-assignment\bin\Debug\net10.0\class%object-assignment.dll
+C:\Users\SALIM\Desktop\class%object-assignment\bin\Debug\net10.0\class%object-assignment.pdb
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.AssemblyInfoInputs.cache
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.AssemblyInfo.cs
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.csproj.CoreCompileInputs.cache
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.sourcelink.json
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.dll
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\refint\class%object-assignment.dll
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.pdb
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\class%object-assignment.genruntimeconfig.cache
+C:\Users\SALIM\Desktop\class%object-assignment\obj\Debug\net10.0\ref\class%object-assignment.dll
